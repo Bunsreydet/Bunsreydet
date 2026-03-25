@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm Det, a computer science student specializing in Software Engineering.
+Committed to writing clean, maintainable code and collaborating within cross-functional teams to deliver high quality software solutions.
+
 <!--
 **Bunsreydet/Bunsreydet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
